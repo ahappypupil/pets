@@ -16,7 +16,7 @@ window.Pet = {
     el.style.cssText = 'position:fixed;left:50%;bottom:40px;transform:translateX(-50%);' +
       'background:' + (bad ? '#E53E3E' : '#2F855A') + ';color:#fff;font-size:22px;font-weight:700;' +
       'padding:16px 30px;border-radius:18px;z-index:100;box-shadow:0 6px 20px rgba(0,0,0,.2);' +
-      'transition:opacity .3s;opacity:1;max-width:90%;text-align:center';
+      'transition:opacity .3s;opacity:1;max-width:90%;text-align:center;pointer-events:none';
     clearTimeout(this._tt);
     this._tt = setTimeout(() => { el.style.opacity = '0'; }, 2200);
   },
